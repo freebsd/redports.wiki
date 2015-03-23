@@ -19,4 +19,4 @@
 * Backend always connects to the Master
 * Fully automate configuration and maintenance
 * Poudriere for building ports
-* Process written in C using curl and threads (static compiled binary)
+* Client written in C using curl and threads (static compiled binary)
