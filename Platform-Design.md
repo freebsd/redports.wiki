@@ -8,6 +8,7 @@
 * Redports API: Jobs, Backends, Login/Logout, Buildlog upload
 * GitHub API integration (triggered per commit)
 * GitHub PULL Request support (optional)
+* Creates GitHub comment or message when build is finished
 * SSL only
 
 ## Backend
