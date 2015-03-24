@@ -1,10 +1,11 @@
 ## Summary
 * Simple code, simple maintenance
 * Reuse existing projects whenever possible
+* .redports.yml in user repository defines user settings
 
 ## Poller (GitHub API integration)
 * GitHub API implementation for commits and pull requests
-* Creates GitHub comment or message when build is finished
+* Creates GitHub comment or message when build is finished (async)
 * REST API written in PHP (Slim Framework)
 * Writes the jobs into a SQLite database
 
