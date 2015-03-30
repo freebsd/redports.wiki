@@ -15,6 +15,7 @@
 * REST API written in PHP (Slim Framework)
 * Data is transferred in JSON format
 * Operates on the SQLite database
+* Small Async Dispatcher in SQLite database (mail, github answers, ...)
 
 ## Backend Master (poudriere master)
 * Connects to the Master via HTTPS
