@@ -1,7 +1,7 @@
 ## Summary
 * Simple code, simple maintenance
 * Reuse existing projects whenever possible
-* .redports.yml in user repository defines user settings
+* .redports.json in user repository defines user settings
 
 ## Poller (GitHub API integration)
 * GitHub API implementation for commits and pull requests
